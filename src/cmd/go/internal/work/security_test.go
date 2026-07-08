@@ -29,6 +29,7 @@ var goodCompilerFlags = [][]string{
 	{"-Wp,-Ufoo"},
 	{"-Wp,-Dfoo1"},
 	{"-Wp,-Ufoo1"},
+	{"-fexcess-precision=standard"},
 	{"-flto"},
 	{"-fobjc-arc"},
 	{"-fno-objc-arc"},
